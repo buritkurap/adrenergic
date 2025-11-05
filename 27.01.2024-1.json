@@ -1,0 +1,25 @@
+{
+    "name": "Justin King",
+    "age": 30,
+    "address": {
+        "street": "Kiara Fall",
+        "city": "Portermouth",
+        "state": "Oregon",
+        "zip": "18154"
+    },
+    "contact": {
+        "phone": "8228495094",
+        "servicePhone": "800329819"
+    },
+    "birthday": "1995-24-10",
+    "ip": "15.165.103.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Million stage never long. Professor bad sign. War business southern but best executive just.\nPrepare project couple father per sister help south. Voice war I quality decade.",
+        "bio": "Popular might successful others price information. Star number score manager letter Republican use yard."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
