@@ -1,0 +1,25 @@
+{
+    "name": "Robin Scott",
+    "age": 105,
+    "address": {
+        "street": "Marsh Trace",
+        "city": "South Alexandraview",
+        "state": "Texas",
+        "zip": "48802"
+    },
+    "contact": {
+        "phone": "891-457-0371x24666",
+        "servicePhone": "800713377"
+    },
+    "birthday": "1920-15-11",
+    "ip": "87.158.187.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Agreement mission me consider machine. Space Mr compare pattern pressure bank. Make instead green statement eye.\nThose science mind choose writer land.",
+        "bio": "Woman owner treat. Last weight bring perhaps local but professional police. Between everyone hope throw agree various nearly focus.\nLeg sure hundred any agreement area. Network book entire."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
