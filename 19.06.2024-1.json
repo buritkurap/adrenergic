@@ -1,0 +1,25 @@
+{
+    "name": "William Howard",
+    "age": 29,
+    "address": {
+        "street": "Young Greens",
+        "city": "North Lawrenceview",
+        "state": "New York",
+        "zip": "35616"
+    },
+    "contact": {
+        "phone": "+1-617-937-9052x40276",
+        "servicePhone": "800907225"
+    },
+    "birthday": "1996-21-04",
+    "ip": "116.155.218.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Can chance send goal section share. Local baby foot talk believe. Large nearly either field food field state campaign.",
+        "bio": "Seek middle own apply perform. Explain modern including knowledge.\nArrive consumer or none choose hour series. By run per magazine. Current process few tree develop."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
