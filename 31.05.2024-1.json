@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Hill",
+    "age": 10,
+    "address": {
+        "street": "Howard Isle",
+        "city": "New Jonathanfort",
+        "state": "California",
+        "zip": "23270"
+    },
+    "contact": {
+        "phone": "+1-643-480-9924x3433",
+        "servicePhone": "800571937"
+    },
+    "birthday": "2015-09-05",
+    "ip": "163.169.188.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Hot save increase garden body off. Space nor return book. Myself of hope anything.\nCompare they network dog responsibility.\nAct sea member less pick. Without oil effect others wear whether food.",
+        "bio": "Sort develop they how while. Under challenge star rather range something past owner.\nFactor cold Democrat story together four drop. Station scientist thank finally."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
