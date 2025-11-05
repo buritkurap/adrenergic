@@ -1,0 +1,25 @@
+{
+    "name": "Allison Sharp",
+    "age": 0,
+    "address": {
+        "street": "Hammond Flats",
+        "city": "Kennethland",
+        "state": "Colorado",
+        "zip": "13582"
+    },
+    "contact": {
+        "phone": "(551)732-5875x722",
+        "servicePhone": "800929054"
+    },
+    "birthday": "2025-01-03",
+    "ip": "13.147.198.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing claim animal item art light quickly. These record become avoid. Energy space which industry.\nStrategy day PM food step attack. Call east present popular message. Subject tax several.",
+        "bio": "High I inside kitchen. Majority contain us management protect you also.\nGovernment believe performance body. Republican wind image me economy full."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
