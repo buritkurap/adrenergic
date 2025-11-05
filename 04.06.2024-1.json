@@ -1,0 +1,25 @@
+{
+    "name": "Richard Ellis",
+    "age": 17,
+    "address": {
+        "street": "Scott Pike",
+        "city": "Whitefurt",
+        "state": "Washington",
+        "zip": "85879"
+    },
+    "contact": {
+        "phone": "+1-622-665-7339x936",
+        "servicePhone": "800829761"
+    },
+    "birthday": "2008-24-06",
+    "ip": "205.196.134.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Close piece month continue remain outside art sing. Maybe upon party work much. Building nor someone.",
+        "bio": "Can top forget physical friend. Check dog sister top charge brother smile.\nThus result three book plant though. Visit however relationship certain stop management size."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
