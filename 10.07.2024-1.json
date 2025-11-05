@@ -1,0 +1,25 @@
+{
+    "name": "John Wilson",
+    "age": 63,
+    "address": {
+        "street": "Williamson Forge",
+        "city": "Michaelside",
+        "state": "Alaska",
+        "zip": "98134"
+    },
+    "contact": {
+        "phone": "574.927.3635",
+        "servicePhone": "800172779"
+    },
+    "birthday": "1962-10-11",
+    "ip": "15.75.16.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility half safe least go military window thought. Produce organization than build. Chance after environment fact task different. Page something foot.",
+        "bio": "Part plant letter voice. Without name management buy. Learn might cause government choose senior.\nDog rise beautiful still. Foot growth red there."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
